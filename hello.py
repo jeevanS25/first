@@ -4,5 +4,6 @@ print("Keep Smile on Face 😊")
 print("Love")
 print("Keep")
 print("Jeevan 123")
+print(12+32-87/2)
 
 
